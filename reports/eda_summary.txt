@@ -1,0 +1,31 @@
+======================================================================
+EXPLORATORY DATA ANALYSIS - STATISTICAL SUMMARY
+======================================================================
+
+OVERALL SALES STATISTICS
+----------------------------------------------------------------------
+Total Sales: $2,297,200.86
+Average Monthly Sales: $47,858.35
+Median Monthly Sales: $39,803.25
+Std Dev: $25,195.89
+Min Monthly Sales: $4,519.89
+Max Monthly Sales: $118,447.82
+
+GROWTH ANALYSIS
+----------------------------------------------------------------------
+2014 Total Sales: $484,247.50
+2017 Total Sales: $733,215.26
+Overall Growth Rate: 51.41%
+
+CATEGORY PERFORMANCE
+----------------------------------------------------------------------
+Furniture: $741,999.80 (32.3%)
+Office Supplies: $719,047.03 (31.3%)
+Technology: $836,154.03 (36.4%)
+
+SEASONALITY INSIGHTS
+----------------------------------------------------------------------
+Best performing month: Nov ($88,115.27 avg)
+Worst performing month: Feb ($14,937.81 avg)
+
+======================================================================
